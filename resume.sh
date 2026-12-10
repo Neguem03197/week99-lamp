@@ -1,0 +1,10 @@
+#!/bin/bash
+sudo yum update -y
+sudo yum install git httpd wget -y
+sudo systemctl start httpd
+sudo systemctl anable httpd
+sudo yum install unzip -y
+wget https://github.com/utrains/static-resume/archive/refs/heads/main.zip
+unzip main.zip
+cp -r static-resume-main/* /var/www/html/
+exit(0)
